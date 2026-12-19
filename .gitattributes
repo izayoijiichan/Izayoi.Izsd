@@ -1,0 +1,177 @@
+﻿# Auto detect
+*   text=auto
+
+# Docker
+Dockerfile      text eol=lf linguist-language=Dockerfile
+*.dockerfile    text eol=lf linguist-language=Dockerfile
+
+# Visual Studio
+*.csproj    text diff=xml eol=lf merge=union
+*.dbproj    text diff=xml eol=lf merge=union
+*.fsproj    text diff=xml eol=lf merge=union
+*.lsproj    text diff=xml eol=lf merge=union
+*.modelproj text diff=xml eol=lf merge=union
+*.props     text diff=xml eol=lf merge=union
+*.sln       text          eol=lf merge=union
+*.slnx      text diff=xml eol=lf merge=union
+*.sqlproj   text diff=xml eol=lf merge=union
+*.vbproj    text diff=xml eol=lf merge=union
+*.vcxproj   text diff=xml eol=lf merge=union
+*.vcproj    text diff=xml eol=lf merge=union
+*.wixproj   text diff=xml eol=lf merge=union
+*.wwaproj   text diff=xml eol=lf merge=union
+
+# Source code
+*.bash      text eol=lf   linguist-language=Shell
+*.bat       text eol=crlf linguist-language=Batchfile
+*.cmd       text eol=crlf linguist-language=Batchfile
+*.cs        text eol=lf diff=csharp linguist-language=C# linguist-detectable=true
+*.cshtml    text eol=lf linguist-language=HTML+Razor linguist-detectable=true
+*.css       text eol=lf diff=css  linguist-language=CSS
+*.htm       text eol=lf diff=html linguist-language=HTML
+*.html      text eol=lf diff=html linguist-language=HTML
+*.js        text eol=lf linguist-language=JavaScript
+*.json      text eol=lf diff=json linguist-language=JSON
+*.jsonc     text eol=lf linguist-language=JSON-with-Comments
+*.less      text eol=lf linguist-language=Less
+*.min.js    text eol=lf diff=minjs linguist-language=JavaScript
+*.proto     text eol=lf linguist-language=Protocol-Buffer
+*.ps1       text eol=crlf linguist-language=PowerShell
+*.psd1      text eol=crlf linguist-language=PowerShell
+*.psm1      text eol=crlf linguist-language=PowerShell
+*.razor     text eol=lf linguist-language=HTML+Razor linguist-detectable=true
+*.sass      text eol=lf linguist-language=Sass
+*.sh        text eol=lf linguist-language=Shell
+*.sql       text eol=lf linguist-language=SQL
+*.ts        text eol=lf linguist-language=TypeScript
+*.tsx       text eol=lf linguist-language=TSX
+*.xhtml     text eol=lf linguist-language=HTML
+*.xml       text eol=lf diff=xml  linguist-language=XML
+*.yaml      text eol=lf diff=yaml linguist-language=YAML
+*.yml       text eol=lf diff=yaml linguist-language=YAML
+
+# Configs
+*.cnf               text eol=lf linguist-language=INI
+*.conf              text eol=lf
+*.config            text eol=lf
+*.env               text eol=lf linguist-language=Dotenv
+*.ini               text eol=lf linguist-language=INI
+*.lock              text -diff
+*.resx              text eol=lf diff=xml linguist-language=XML
+*.tsconfig.json     text eol=lf linguist-language=JSON-with-Comments
+.dockerignore       text eol=lf linguist-language=Ignore-List
+.editorconfig       text eol=lf linguist-language=EditorConfig
+.gitattributes      text eol=lf linguist-language=Git-Attributes
+.gitconfig          text eol=lf linguist-language=Git-Config
+.gitignore          text eol=lf linguist-language=Ignore-List
+.ignore             text eol=lf linguist-language=Ignore-List
+.htaccess           text eol=lf linguist-language=ApacheConf
+Makefile            text eol=lf linguist-language=Makefile
+makefile            text eol=lf linguist-language=Makefile
+package.json        text eol=lf diff=json linguist-language=JSON
+package-lock.json   text eol=lf -diff
+
+# Documentation
+*.md            text eol=lf diff=markdown linguist-language=Markdown
+*.txt           text eol=lf
+AUTHORS         text eol=lf
+CHANGELOG       text eol=lf
+CHANGES         text eol=lf
+CONTRIBUTING    text eol=lf
+COPYING         text eol=lf
+copyright       text eol=lf
+*COPYRIGHT*     text eol=lf
+INSTALL         text eol=lf
+license         text eol=lf
+LICENSE         text eol=lf
+NEWS            text eol=lf
+readme          text eol=lf
+*README*        text eol=lf
+TODO            text eol=lf
+
+# Prevent EOL conversion for arbitrary binary payloads
+*.bin   binary -merge
+*.bytes binary -merge
+*.dat   binary -merge
+
+# Standard to msysgit
+*.doc   binary -merge diff=astextplain
+*.DOC   binary -merge diff=astextplain
+*.docx  binary -merge diff=astextplain
+*.DOCX  binary -merge diff=astextplain
+*.dot   binary -merge diff=astextplain
+*.DOT   binary -merge diff=astextplain
+*.pdf   binary -merge diff=astextplain
+*.PDF   binary -merge diff=astextplain
+*.rtf   binary -merge diff=astextplain
+*.RTF   binary -merge diff=astextplain
+
+# Image files
+*.bmp   binary -merge
+*.exr   binary -merge
+*.hdr   binary -merge
+*.ico   binary -merge
+*.iff   binary -merge
+*.jpeg  binary -merge
+*.jpg   binary -merge
+*.pict  binary -merge
+*.png   binary -merge
+*.psd   binary -merge
+*.svg   binary -merge
+*.tga   binary -merge
+*.tif   binary -merge
+*.tiff  binary -merge
+*.webp  binary -merge
+
+# Audio files
+*.aac   binary -merge
+*.aif   binary -merge
+*.aiff  binary -merge
+*.it    binary -merge
+*.flac  binary -merge
+*.m4a   binary -merge
+*.mod   binary -merge
+*.mp3   binary -merge
+*.ogg   binary -merge
+*.s3m   binary -merge
+*.wav   binary -merge
+*.xm    binary -merge
+
+# Video files
+*.asf   binary -merge
+*.avi   binary -merge
+*.flv   binary -merge
+*.mov   binary -merge
+*.mp4   binary -merge
+*.mpeg  binary -merge
+*.mpg   binary -merge
+*.ogv   binary -merge
+*.wmv   binary -merge
+*.webm  binary -merge
+
+# Font files
+*.eot   binary -merge
+*.otf   binary -merge
+*.ttf   binary -merge
+*.woff  binary -merge
+*.woff2 binary -merge
+
+# Compressed Archive files
+*.7z    binary -merge
+*.bz2   binary -merge
+*.gz    binary -merge
+*.rar   binary -merge
+*.tar   binary -merge
+*.tgz   binary -merge
+*.zip   binary -merge
+
+# Compiled Dynamic Library
+*.dll   binary -merge
+*.pdb   binary -merge
+
+# Executable/Installer
+*.exe   binary -merge
+
+# Other binary files
+*.mo    binary -merge
+*.phar  binary -merge
