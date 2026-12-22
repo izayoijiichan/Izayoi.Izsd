@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Izayoi.Izsd/Runtime/Izayoi.Izsd.csproj" />
+  <Project Path="Izayoi.Izsd.App/Izayoi.Izsd.App.csproj" />
+  <Project Path="Izayoi.Izsd.Tests/Izayoi.Izsd.Tests.csproj" />
+</Solution>

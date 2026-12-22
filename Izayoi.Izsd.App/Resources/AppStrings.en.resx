@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ApplicationDescription" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Open...</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Save As...</value>
+  </data>
+  <data name="Validate" xml:space="preserve">
+    <value>Validate</value>
+  </data>
+  <data name="FormatJson" xml:space="preserve">
+    <value>Format JSON</value>
+  </data>
+  <data name="EditorPlaceholder" xml:space="preserve">
+    <value>Drag and drop an .izsd file, or paste an IZSD document</value>
+  </data>
+  <data name="EditorDropFileTypeFailure" xml:space="preserve">
+    <value>Drop a single .izsd or .json file here.</value>
+  </data>
+  <data name="ReadyStatus" xml:space="preserve">
+    <value>Ready. Open or enter JSON.</value>
+  </data>
+  <data name="Unsaved" xml:space="preserve">
+    <value>Unsaved</value>
+  </data>
+  <data name="NewDocument" xml:space="preserve">
+    <value>New document</value>
+  </data>
+  <data name="OpenDialogTitle" xml:space="preserve">
+    <value>Open IZSD file</value>
+  </data>
+  <data name="SaveDialogTitle" xml:space="preserve">
+    <value>Save IZSD file</value>
+  </data>
+  <data name="FileTypeDescription" xml:space="preserve">
+    <value>IZSD / JSON</value>
+  </data>
+  <data name="DefaultFileName" xml:space="preserve">
+    <value>document.izsd</value>
+  </data>
+  <data name="ReadFailure" xml:space="preserve">
+    <value>Failed to read the file: {0}</value>
+  </data>
+  <data name="ReadPermissionFailure" xml:space="preserve">
+    <value>You do not have permission to read the file: {0}</value>
+  </data>
+  <data name="ReadBomFailure" xml:space="preserve">
+    <value>Files with a BOM cannot be opened. Use UTF-8 without a BOM.</value>
+  </data>
+  <data name="ReadEncodingFailure" xml:space="preserve">
+    <value>Cannot read the file as UTF-8: {0}</value>
+  </data>
+  <data name="FormatFailure" xml:space="preserve">
+    <value>Could not format JSON. Check the document: {0}</value>
+  </data>
+  <data name="SaveSuccess" xml:space="preserve">
+    <value>File saved. Run Validate if needed.</value>
+  </data>
+  <data name="SaveFailure" xml:space="preserve">
+    <value>Failed to save the file: {0}</value>
+  </data>
+  <data name="SavePermissionFailure" xml:space="preserve">
+    <value>You do not have permission to save the file: {0}</value>
+  </data>
+  <data name="SaveBomFailure" xml:space="preserve">
+    <value>The document must not start with a BOM.</value>
+  </data>
+  <data name="SaveEncodingFailure" xml:space="preserve">
+    <value>Cannot save the document as UTF-8: {0}</value>
+  </data>
+  <data name="ValidationSuccess" xml:space="preserve">
+    <value>Validation succeeded: the document is valid IZSD.</value>
+  </data>
+  <data name="DocumentTab" xml:space="preserve">
+    <value>Document editor</value>
+  </data>
+  <data name="ConverterTab" xml:space="preserve">
+    <value>IZSD / JSON converter</value>
+  </data>
+  <data name="ToJson" xml:space="preserve">
+    <value>IZSD → JSON</value>
+  </data>
+  <data name="ToIzsd" xml:space="preserve">
+    <value>JSON → IZSD</value>
+  </data>
+  <data name="IzsdPaneTitle" xml:space="preserve">
+    <value>IZSD</value>
+  </data>
+  <data name="JsonPaneTitle" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Indent" xml:space="preserve">
+    <value>Indent</value>
+  </data>
+  <data name="RemoveIndent" xml:space="preserve">
+    <value>Remove indent</value>
+  </data>
+  <data name="IzsdConverterPlaceholder" xml:space="preserve">
+    <value>Drag and drop an .izsd file or paste an IZSD document</value>
+  </data>
+  <data name="JsonConverterPlaceholder" xml:space="preserve">
+    <value>Drag and drop a .json file or paste a JSON document</value>
+  </data>
+  <data name="ConverterReadyStatus" xml:space="preserve">
+    <value>Enter a document in the input pane to convert.</value>
+  </data>
+  <data name="CharacterCount" xml:space="preserve">
+    <value>Characters: {0}</value>
+  </data>
+  <data name="DropFileTypeFailure" xml:space="preserve">
+    <value>Drop a single {0} file here.</value>
+  </data>
+  <data name="DroppedFileSuccess" xml:space="preserve">
+    <value>Loaded {0}.</value>
+  </data>
+  <data name="DropReadFailure" xml:space="preserve">
+    <value>Failed to read the dropped file: {0}</value>
+  </data>
+  <data name="DropReadPermissionFailure" xml:space="preserve">
+    <value>You do not have permission to read the dropped file: {0}</value>
+  </data>
+  <data name="DropReadEncodingFailure" xml:space="preserve">
+    <value>Cannot read the dropped file as UTF-8: {0}</value>
+  </data>
+  <data name="DropBomFailure" xml:space="preserve">
+    <value>Files with a BOM cannot be loaded. Use UTF-8 without a BOM.</value>
+  </data>
+  <data name="TypeLossMessage" xml:space="preserve">
+    <value>Converting IZSD to ordinary JSON does not preserve IZSD schema type information, such as numeric widths and reference types.</value>
+  </data>
+  <data name="IzsdToJsonSuccess" xml:space="preserve">
+    <value>Converted IZSD to JSON.</value>
+  </data>
+  <data name="JsonToIzsdSuccess" xml:space="preserve">
+    <value>Generated IZSD from JSON. Types were inferred from JSON values.</value>
+  </data>
+  <data name="ConversionFailure" xml:space="preserve">
+    <value>Conversion failed: {0}</value>
+  </data>
+  <data name="ValidationSummary" xml:space="preserve">
+    <value>Validation result: {0} error(s), {1} warning(s)</value>
+  </data>
+  <data name="MoreValidationIssues" xml:space="preserve">
+    <value>{0} more</value>
+  </data>
+  <data name="UnsavedChangesTitle" xml:space="preserve">
+    <value>Unsaved changes</value>
+  </data>
+  <data name="SaveButton" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="DiscardButton" xml:space="preserve">
+    <value>Discard</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="SaveChangesPrompt" xml:space="preserve">
+    <value>Would you like to save your changes?</value>
+  </data>
+  <data name="UnsavedPathFormat" xml:space="preserve">
+    <value>{0} • {1}</value>
+  </data>
+  <data name="ApplicationTitle" xml:space="preserve">
+    <value>IZSD Editor</value>
+  </data>
+</root>

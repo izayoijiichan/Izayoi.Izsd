@@ -1,0 +1,111 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1050" d:DesignHeight="720"
+        x:Class="Izayoi.Izsd.App.MainWindow"
+        Title="" Width="1050" Height="720" MinWidth="720" MinHeight="480">
+    <Grid Margin="22">
+        <TabControl>
+            <TabItem x:Name="DocumentTab">
+                <Grid RowDefinitions="Auto,*,Auto" Margin="12">
+                    <Border Margin="0,0,0,14" Padding="0,0,0,14" BorderBrush="#30808080" BorderThickness="0,0,0,1">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Button x:Name="NewButton" Click="New_Click" />
+                            <Button x:Name="OpenButton" Click="Open_Click" />
+                            <Button x:Name="SaveButton" Click="Save_Click" />
+                            <Button x:Name="SaveAsButton" Click="SaveAs_Click" />
+                            <Border Width="1" Margin="5,2" Background="#60808080" />
+                            <Button x:Name="ValidateButton" Click="Validate_Click" />
+                            <Button x:Name="FormatButton" Click="Format_Click" />
+                        </StackPanel>
+                    </Border>
+
+                    <TextBox x:Name="Editor"
+                             Grid.Row="1"
+                             AcceptsReturn="True"
+                             AcceptsTab="True"
+                             TextWrapping="NoWrap"
+                             FontFamily="Cascadia Mono, Consolas, monospace"
+                             FontSize="14"
+                             ScrollViewer.HorizontalScrollBarVisibility="Auto"
+                             ScrollViewer.VerticalScrollBarVisibility="Auto" />
+
+                    <Border Grid.Row="2" Margin="0,14,0,0" Padding="12,9" CornerRadius="6" Background="#10808080">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <SelectableTextBlock x:Name="StatusText" VerticalAlignment="Center" TextWrapping="Wrap" />
+                            <TextBlock x:Name="PathText" Grid.Column="1" Opacity="0.7" VerticalAlignment="Center" Margin="16,0,0,0" />
+                        </Grid>
+                    </Border>
+                </Grid>
+            </TabItem>
+            <TabItem x:Name="ConverterTab">
+                <Grid RowDefinitions="*,Auto,Auto,Auto" Margin="12">
+                    <Grid ColumnDefinitions="*,Auto,*" ColumnSpacing="12">
+                        <Grid RowDefinitions="Auto,*,Auto">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <TextBlock x:Name="IzsdPaneTitle" Margin="0,0,0,6" FontWeight="SemiBold" />
+                                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                                    <Button x:Name="IzsdIndentButton" Click="IzsdIndent_Click" />
+                                    <Button x:Name="IzsdUnindentButton" Click="IzsdUnindent_Click" />
+                                </StackPanel>
+                            </Grid>
+                            <TextBox x:Name="IzsdInput"
+                                     Grid.Row="1"
+                                     AcceptsReturn="True"
+                                     AcceptsTab="True"
+                                     TextWrapping="NoWrap"
+                                     FontFamily="Cascadia Mono, Consolas, monospace"
+                                                   FontSize="14"
+                                                   ScrollViewer.HorizontalScrollBarVisibility="Auto"
+                                                   ScrollViewer.VerticalScrollBarVisibility="Auto" />
+                                         <TextBlock x:Name="IzsdCharacterCount" Grid.Row="2" Margin="0,6,0,0" Opacity="0.7" />
+                                     </Grid>
+                                     <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="8">
+                            <Button x:Name="RightArrowButton" Click="ToJson_Click" Content="→" ToolTip.Tip="IZSD → JSON" />
+                            <Button x:Name="LeftArrowButton" Click="ToIzsd_Click" Content="←" ToolTip.Tip="JSON → IZSD" />
+                        </StackPanel>
+                        <Grid Grid.Column="2" RowDefinitions="Auto,*,Auto">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <TextBlock x:Name="JsonPaneTitle" Margin="0,0,0,6" FontWeight="SemiBold" />
+                                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                                    <Button x:Name="JsonIndentButton" Click="JsonIndent_Click" />
+                                    <Button x:Name="JsonUnindentButton" Click="JsonUnindent_Click" />
+                                </StackPanel>
+                            </Grid>
+                            <TextBox x:Name="JsonOutput"
+                                     Grid.Row="1"
+                                     AcceptsReturn="True"
+                                     AcceptsTab="True"
+                                     TextWrapping="NoWrap"
+                                     FontFamily="Cascadia Mono, Consolas, monospace"
+                                                       FontSize="14"
+                                                       ScrollViewer.HorizontalScrollBarVisibility="Auto"
+                                                       ScrollViewer.VerticalScrollBarVisibility="Auto" />
+                                             <TextBlock x:Name="JsonCharacterCount" Grid.Row="2" Margin="0,6,0,0" Opacity="0.7" />
+                                         </Grid>
+                                             </Grid>
+                                             <Border Grid.Row="1" Margin="0,10,0,0" Height="28" CornerRadius="5" Background="#20808080" ClipToBounds="True">
+                                                 <Grid x:Name="CharacterRatioBar" ColumnDefinitions="*,*">
+                                                     <Border x:Name="IzsdRatioSegment" Grid.Column="0" Background="#FF4C78A8">
+                                                         <TextBlock x:Name="IzsdRatioText" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="White" FontWeight="SemiBold" />
+                                                     </Border>
+                                                     <Border x:Name="JsonRatioSegment" Grid.Column="1" Background="#FF48A999">
+                                                         <TextBlock x:Name="JsonRatioText" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="White" FontWeight="SemiBold" />
+                                                     </Border>
+                                                 </Grid>
+                                                                       </Border>
+                                             <Border Grid.Row="2" Margin="0,10,0,0" Padding="12,9" CornerRadius="6" Background="#20D99A00">
+                                                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                                                     <TextBlock Text="⚠" FontSize="18" FontWeight="Bold" Foreground="#FFD08000" VerticalAlignment="Center" />
+                                                     <TextBlock x:Name="TypeLossWarningText" Grid.Column="1" VerticalAlignment="Center" TextWrapping="Wrap" />
+                                                 </Grid>
+                                             </Border>
+                                                                       <Border Grid.Row="3" Margin="0,14,0,0" Padding="12,9" CornerRadius="6" Background="#10808080">
+                                                                           <SelectableTextBlock x:Name="ConverterStatusText" VerticalAlignment="Center" TextWrapping="Wrap" />
+                                                                       </Border>
+                                                                   </Grid>
+                                                               </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

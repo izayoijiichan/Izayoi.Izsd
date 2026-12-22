@@ -1,0 +1,23 @@
+{
+  "name": "com.izayoi.izsd",
+  "displayName": "IZSD C#",
+  "description": "",
+  "version": "1.0.0",
+  "keywords": [
+    "izsd",
+    "unity",
+    "unity3d",
+    "unity3d-plugin"
+  ],
+  "unity": "2021.3",
+  "author": {
+    "name" : "Izayoi"
+  },
+  "dependencies": {
+    "org.nuget.microsoft.bcl.asyncinterfaces": "8.0.0",
+    "org.nuget.system.io.pipelines": "8.0.0",
+    "org.nuget.system.text.encodings.web": "8.0.0",
+    "org.nuget.system.text.json": "8.0.0",
+    "org.nuget.system.threading.tasks.extensions": "4.5.4"
+  }
+}
